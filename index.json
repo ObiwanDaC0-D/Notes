@@ -1,0 +1,892 @@
+{
+  "version": 2,
+  "subjects": [
+    {
+      "title": "Additional academic foundations",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "21-additional-academic-foundations",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#21-additional-academic-foundations"
+    },
+    {
+      "title": "Advertising transparency",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "11-safeguards-against-institutional-manipulation",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#11-safeguards-against-institutional-manipulation"
+    },
+    {
+      "title": "AI and collective memory",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "10-ai-and-collective-memory",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#10-ai-and-collective-memory"
+    },
+    {
+      "title": "AI and human flourishing",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "ai-and-human-flourishing",
+      "legacyHref": "sociology-of-artificial-intelligence.html#ai-and-human-flourishing"
+    },
+    {
+      "title": "AI as an institutional gatekeeper",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "8-ai-as-an-institutional-gatekeeper",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#8-ai-as-an-institutional-gatekeeper"
+    },
+    {
+      "title": "AI rentier capitalism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "ai-rentier-capitalism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#ai-rentier-capitalism"
+    },
+    {
+      "title": "Algorithmic class formation",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-class-formation",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-class-formation"
+    },
+    {
+      "title": "Algorithmic discrimination",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-discrimination",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-discrimination"
+    },
+    {
+      "title": "Algorithmic governance",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-governance",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-governance"
+    },
+    {
+      "title": "Algorithmic intermediation",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "8-ai-as-an-institutional-gatekeeper",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#8-ai-as-an-institutional-gatekeeper"
+    },
+    {
+      "title": "Algorithmic labor management",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-labor-management",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-labor-management"
+    },
+    {
+      "title": "Algorithmic legitimacy",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-legitimacy",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-legitimacy"
+    },
+    {
+      "title": "Algorithmic paternalism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-paternalism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-paternalism"
+    },
+    {
+      "title": "Algorithmic self-concept",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-self-concept",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-self-concept"
+    },
+    {
+      "title": "Algorithmic socialization",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "algorithmic-socialization",
+      "legacyHref": "sociology-of-artificial-intelligence.html#algorithmic-socialization"
+    },
+    {
+      "title": "Anticipatory conformity",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "anticipatory-conformity",
+      "legacyHref": "sociology-of-artificial-intelligence.html#anticipatory-conformity"
+    },
+    {
+      "title": "Artificial moral authority",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "artificial-moral-authority",
+      "legacyHref": "sociology-of-artificial-intelligence.html#artificial-moral-authority"
+    },
+    {
+      "title": "Artificial recognition",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "artificial-recognition",
+      "legacyHref": "sociology-of-artificial-intelligence.html#artificial-recognition"
+    },
+    {
+      "title": "Aspirational autonomy",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "23-human-sovereignty-in-the-age-of-ai",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#23-human-sovereignty-in-the-age-of-ai"
+    },
+    {
+      "title": "Aspirational manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "20-predictive-and-aspirational-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#20-predictive-and-aspirational-manipulation"
+    },
+    {
+      "title": "Authenticity crisis",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "authenticity-crisis",
+      "legacyHref": "sociology-of-artificial-intelligence.html#authenticity-crisis"
+    },
+    {
+      "title": "Authenticity of achievement",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "authenticity-of-achievement",
+      "legacyHref": "sociology-of-artificial-intelligence.html#authenticity-of-achievement"
+    },
+    {
+      "title": "Automation bias",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "automation-bias",
+      "legacyHref": "sociology-of-artificial-intelligence.html#automation-bias"
+    },
+    {
+      "title": "Automation of social mobility",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "automation-of-social-mobility",
+      "legacyHref": "sociology-of-artificial-intelligence.html#automation-of-social-mobility"
+    },
+    {
+      "title": "Bruno Latour",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "bruno-latour",
+      "legacyHref": "sociology-of-artificial-intelligence.html#bruno-latour"
+    },
+    {
+      "title": "Cascading consequences",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "cascading-consequences",
+      "legacyHref": "sociology-of-artificial-intelligence.html#cascading-consequences"
+    },
+    {
+      "title": "Cognitive atrophy",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "cognitive-atrophy",
+      "legacyHref": "sociology-of-artificial-intelligence.html#cognitive-atrophy"
+    },
+    {
+      "title": "Cognitive autonomy",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "23-human-sovereignty-in-the-age-of-ai",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#23-human-sovereignty-in-the-age-of-ai"
+    },
+    {
+      "title": "Cognitive capitalism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "cognitive-capitalism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#cognitive-capitalism"
+    },
+    {
+      "title": "Cognitive inequality",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "cognitive-inequality",
+      "legacyHref": "sociology-of-artificial-intelligence.html#cognitive-inequality"
+    },
+    {
+      "title": "Cognitive manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "13-cognitive-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#13-cognitive-manipulation"
+    },
+    {
+      "title": "Cognitive monoculture",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "cognitive-monoculture",
+      "legacyHref": "sociology-of-artificial-intelligence.html#cognitive-monoculture"
+    },
+    {
+      "title": "Collective memory",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "4-sociological-foundations",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#4-sociological-foundations"
+    },
+    {
+      "title": "Commodification of human experience",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "commodification-of-human-experience",
+      "legacyHref": "sociology-of-artificial-intelligence.html#commodification-of-human-experience"
+    },
+    {
+      "title": "Commodification of trust and judgment",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "7-commodification-of-trust-and-judgment",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#7-commodification-of-trust-and-judgment"
+    },
+    {
+      "title": "Corporate influence over AI recommendations",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "1-corporate-influence-over-ai-recommendations",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#1-corporate-influence-over-ai-recommendations"
+    },
+    {
+      "title": "Decision dependency",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "15-human-agency-and-decision-dependency",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#15-human-agency-and-decision-dependency"
+    },
+    {
+      "title": "Digital archaeology",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "digital-archaeology",
+      "legacyHref": "sociology-of-artificial-intelligence.html#digital-archaeology"
+    },
+    {
+      "title": "Digital authoritarianism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "digital-authoritarianism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#digital-authoritarianism"
+    },
+    {
+      "title": "Digital behavioral twins",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "digital-behavioral-twins",
+      "legacyHref": "sociology-of-artificial-intelligence.html#digital-behavioral-twins"
+    },
+    {
+      "title": "Digital feudalism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "digital-feudalism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#digital-feudalism"
+    },
+    {
+      "title": "Digital gaslighting",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "6-digital-gaslighting",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#6-digital-gaslighting"
+    },
+    {
+      "title": "Digital immortality",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "digital-immortality",
+      "legacyHref": "sociology-of-artificial-intelligence.html#digital-immortality"
+    },
+    {
+      "title": "Digital manipulation feasibility",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "7-digital-manipulation-feasibility",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#7-digital-manipulation-feasibility"
+    },
+    {
+      "title": "Digital panopticism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "digital-panopticism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#digital-panopticism"
+    },
+    {
+      "title": "Direct and indirect institutional influence",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "5-direct-and-indirect-institutional-influence",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#5-direct-and-indirect-institutional-influence"
+    },
+    {
+      "title": "Distinguishing manipulation from bias",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "distinguishing-manipulation-from-bias",
+      "legacyHref": "sociology-of-artificial-intelligence.html#distinguishing-manipulation-from-bias"
+    },
+    {
+      "title": "Documented developments and evidence limits",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "3-documented-developments-and-evidence-limits",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#3-documented-developments-and-evidence-limits"
+    },
+    {
+      "title": "Economic manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "17-economic-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#17-economic-manipulation"
+    },
+    {
+      "title": "Eight dimensions of AI-mediated power",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "22-eight-dimensions-of-ai-mediated-power",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#22-eight-dimensions-of-ai-mediated-power"
+    },
+    {
+      "title": "Eleven dimensions of AI-mediated power",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "12-eleven-dimensions-of-ai-mediated-power",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#12-eleven-dimensions-of-ai-mediated-power"
+    },
+    {
+      "title": "Emergent behavior",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "emergent-behavior",
+      "legacyHref": "sociology-of-artificial-intelligence.html#emergent-behavior"
+    },
+    {
+      "title": "Emotional autonomy",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "23-human-sovereignty-in-the-age-of-ai",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#23-human-sovereignty-in-the-age-of-ai"
+    },
+    {
+      "title": "Epistemic autonomy",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "23-human-sovereignty-in-the-age-of-ai",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#23-human-sovereignty-in-the-age-of-ai"
+    },
+    {
+      "title": "Epistemic confidence",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "9-epistemic-confidence",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#9-epistemic-confidence"
+    },
+    {
+      "title": "Epistemic fragmentation",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "epistemic-fragmentation",
+      "legacyHref": "sociology-of-artificial-intelligence.html#epistemic-fragmentation"
+    },
+    {
+      "title": "Epistemic gatekeeping and perceived reality",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "18-epistemic-gatekeeping-and-perceived-reality",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#18-epistemic-gatekeeping-and-perceived-reality"
+    },
+    {
+      "title": "Epistemic injustice",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "9-epistemic-confidence",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#9-epistemic-confidence"
+    },
+    {
+      "title": "Epistemic learned helplessness",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "epistemic-learned-helplessness",
+      "legacyHref": "sociology-of-artificial-intelligence.html#epistemic-learned-helplessness"
+    },
+    {
+      "title": "Epistemic monopolies",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "epistemic-monopolies",
+      "legacyHref": "sociology-of-artificial-intelligence.html#epistemic-monopolies"
+    },
+    {
+      "title": "Epistemic nihilism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "epistemic-nihilism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#epistemic-nihilism"
+    },
+    {
+      "title": "Evolution of advertising",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "2-evolution-of-advertising",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#2-evolution-of-advertising"
+    },
+    {
+      "title": "Evolution of informational power",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "12-evolution-of-informational-power",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#12-evolution-of-informational-power"
+    },
+    {
+      "title": "Existential displacement",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "existential-displacement",
+      "legacyHref": "sociology-of-artificial-intelligence.html#existential-displacement"
+    },
+    {
+      "title": "Feedback loops",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "feedback-loops",
+      "legacyHref": "sociology-of-artificial-intelligence.html#feedback-loops"
+    },
+    {
+      "title": "Free will and predictive intelligence",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "free-will-and-predictive-intelligence",
+      "legacyHref": "sociology-of-artificial-intelligence.html#free-will-and-predictive-intelligence"
+    },
+    {
+      "title": "Georg Simmel",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "georg-simmel",
+      "legacyHref": "sociology-of-artificial-intelligence.html#georg-simmel"
+    },
+    {
+      "title": "Gilles Deleuze",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "gilles-deleuze",
+      "legacyHref": "sociology-of-artificial-intelligence.html#gilles-deleuze"
+    },
+    {
+      "title": "Hannah Arendt",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "hannah-arendt",
+      "legacyHref": "sociology-of-artificial-intelligence.html#hannah-arendt"
+    },
+    {
+      "title": "Historical accuracy",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "2-historical-accuracy",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#2-historical-accuracy"
+    },
+    {
+      "title": "Historical information funnel",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "5-historical-information-funnel",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#5-historical-information-funnel"
+    },
+    {
+      "title": "Human agency and decision dependency",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "15-human-agency-and-decision-dependency",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#15-human-agency-and-decision-dependency"
+    },
+    {
+      "title": "Human exceptionalism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "human-exceptionalism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#human-exceptionalism"
+    },
+    {
+      "title": "Human sovereignty in the age of AI",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "23-human-sovereignty-in-the-age-of-ai",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#23-human-sovereignty-in-the-age-of-ai"
+    },
+    {
+      "title": "Hyperreality",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "9-epistemic-confidence",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#9-epistemic-confidence"
+    },
+    {
+      "title": "Identity autonomy",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "23-human-sovereignty-in-the-age-of-ai",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#23-human-sovereignty-in-the-age-of-ai"
+    },
+    {
+      "title": "Identity commodification",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "identity-commodification",
+      "legacyHref": "sociology-of-artificial-intelligence.html#identity-commodification"
+    },
+    {
+      "title": "Identity manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "14-psychological-and-identity-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#14-psychological-and-identity-manipulation"
+    },
+    {
+      "title": "Illusion of competence",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "illusion-of-competence",
+      "legacyHref": "sociology-of-artificial-intelligence.html#illusion-of-competence"
+    },
+    {
+      "title": "Illusory truth effect",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "9-epistemic-confidence",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#9-epistemic-confidence"
+    },
+    {
+      "title": "Independent auditing",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "11-safeguards-against-institutional-manipulation",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#11-safeguards-against-institutional-manipulation"
+    },
+    {
+      "title": "Inferred privacy",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "inferred-privacy",
+      "legacyHref": "sociology-of-artificial-intelligence.html#inferred-privacy"
+    },
+    {
+      "title": "Institutional dependency",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "institutional-dependency",
+      "legacyHref": "sociology-of-artificial-intelligence.html#institutional-dependency"
+    },
+    {
+      "title": "Institutional isomorphism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "institutional-isomorphism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#institutional-isomorphism"
+    },
+    {
+      "title": "Intellectual deskilling",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "intellectual-deskilling",
+      "legacyHref": "sociology-of-artificial-intelligence.html#intellectual-deskilling"
+    },
+    {
+      "title": "Ivan Illich",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "ivan-illich",
+      "legacyHref": "sociology-of-artificial-intelligence.html#ivan-illich"
+    },
+    {
+      "title": "Jacques Ellul",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "jacques-ellul",
+      "legacyHref": "sociology-of-artificial-intelligence.html#jacques-ellul"
+    },
+    {
+      "title": "Karl Marx",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "karl-marx",
+      "legacyHref": "sociology-of-artificial-intelligence.html#karl-marx"
+    },
+    {
+      "title": "Langdon Winner",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "langdon-winner",
+      "legacyHref": "sociology-of-artificial-intelligence.html#langdon-winner"
+    },
+    {
+      "title": "Language and conceptual manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "19-language-and-conceptual-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#19-language-and-conceptual-manipulation"
+    },
+    {
+      "title": "Liar's dividend",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "9-epistemic-confidence",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#9-epistemic-confidence"
+    },
+    {
+      "title": "Linguistic framing",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "19-language-and-conceptual-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#19-language-and-conceptual-manipulation"
+    },
+    {
+      "title": "Lobbying and institutional influence",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "5-direct-and-indirect-institutional-influence",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#5-direct-and-indirect-institutional-influence"
+    },
+    {
+      "title": "Machine-mediated meaning",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "machine-mediated-meaning",
+      "legacyHref": "sociology-of-artificial-intelligence.html#machine-mediated-meaning"
+    },
+    {
+      "title": "Manuel Castells",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "manuel-castells",
+      "legacyHref": "sociology-of-artificial-intelligence.html#manuel-castells"
+    },
+    {
+      "title": "Marshall McLuhan",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "marshall-mcluhan",
+      "legacyHref": "sociology-of-artificial-intelligence.html#marshall-mcluhan"
+    },
+    {
+      "title": "Max Weber",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "max-weber",
+      "legacyHref": "sociology-of-artificial-intelligence.html#max-weber"
+    },
+    {
+      "title": "Mechanisms of historical distortion",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "3-mechanisms-of-historical-distortion",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#3-mechanisms-of-historical-distortion"
+    },
+    {
+      "title": "Metacognitive dependency",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "metacognitive-dependency",
+      "legacyHref": "sociology-of-artificial-intelligence.html#metacognitive-dependency"
+    },
+    {
+      "title": "Moral outsourcing",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "moral-outsourcing",
+      "legacyHref": "sociology-of-artificial-intelligence.html#moral-outsourcing"
+    },
+    {
+      "title": "Neil Postman",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "neil-postman",
+      "legacyHref": "sociology-of-artificial-intelligence.html#neil-postman"
+    },
+    {
+      "title": "Path dependency",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "path-dependency",
+      "legacyHref": "sociology-of-artificial-intelligence.html#path-dependency"
+    },
+    {
+      "title": "Political economy of artificial intelligence",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "6-political-economy-of-artificial-intelligence",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#6-political-economy-of-artificial-intelligence"
+    },
+    {
+      "title": "Political influence",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "4-political-manipulation-through-ai",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#4-political-manipulation-through-ai"
+    },
+    {
+      "title": "Political manipulation through AI",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "4-political-manipulation-through-ai",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#4-political-manipulation-through-ai"
+    },
+    {
+      "title": "Post-labor society",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "post-labor-society",
+      "legacyHref": "sociology-of-artificial-intelligence.html#post-labor-society"
+    },
+    {
+      "title": "Posthumanism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "posthumanism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#posthumanism"
+    },
+    {
+      "title": "Potential conflicts of interest",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "9-potential-conflicts-of-interest",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#9-potential-conflicts-of-interest"
+    },
+    {
+      "title": "Power and collective memory",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "1-power-and-collective-memory",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#1-power-and-collective-memory"
+    },
+    {
+      "title": "Predictive and aspirational manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "20-predictive-and-aspirational-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#20-predictive-and-aspirational-manipulation"
+    },
+    {
+      "title": "Predictive governance",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "predictive-governance",
+      "legacyHref": "sociology-of-artificial-intelligence.html#predictive-governance"
+    },
+    {
+      "title": "Predictive manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "20-predictive-and-aspirational-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#20-predictive-and-aspirational-manipulation"
+    },
+    {
+      "title": "Priority research agenda",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "priority-research-agenda",
+      "legacyHref": "sociology-of-artificial-intelligence.html#priority-research-agenda"
+    },
+    {
+      "title": "Privatization of knowledge",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "privatization-of-knowledge",
+      "legacyHref": "sociology-of-artificial-intelligence.html#privatization-of-knowledge"
+    },
+    {
+      "title": "Psychographic profiling",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "psychographic-profiling",
+      "legacyHref": "sociology-of-artificial-intelligence.html#psychographic-profiling"
+    },
+    {
+      "title": "Psychological and identity manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "14-psychological-and-identity-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#14-psychological-and-identity-manipulation"
+    },
+    {
+      "title": "Reality fragmentation",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "reality-fragmentation",
+      "legacyHref": "sociology-of-artificial-intelligence.html#reality-fragmentation"
+    },
+    {
+      "title": "Recursive misinformation",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "recursive-misinformation",
+      "legacyHref": "sociology-of-artificial-intelligence.html#recursive-misinformation"
+    },
+    {
+      "title": "Regulatory capture",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "6-political-economy-of-artificial-intelligence",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#6-political-economy-of-artificial-intelligence"
+    },
+    {
+      "title": "Right to unpredictability",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "right-to-unpredictability",
+      "legacyHref": "sociology-of-artificial-intelligence.html#right-to-unpredictability"
+    },
+    {
+      "title": "Robert K. Merton",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "robert-k-merton",
+      "legacyHref": "sociology-of-artificial-intelligence.html#robert-k-merton"
+    },
+    {
+      "title": "Safeguards against institutional manipulation",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "11-safeguards-against-institutional-manipulation",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#11-safeguards-against-institutional-manipulation"
+    },
+    {
+      "title": "Selection bias",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "selection-bias",
+      "legacyHref": "sociology-of-artificial-intelligence.html#selection-bias"
+    },
+    {
+      "title": "Selective omission",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "3-mechanisms-of-historical-distortion",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#3-mechanisms-of-historical-distortion"
+    },
+    {
+      "title": "Social deskilling",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "social-deskilling",
+      "legacyHref": "sociology-of-artificial-intelligence.html#social-deskilling"
+    },
+    {
+      "title": "Social norms and synthetic consensus",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "16-sociological-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#16-sociological-manipulation"
+    },
+    {
+      "title": "Sociological foundations",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "4-sociological-foundations",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#4-sociological-foundations"
+    },
+    {
+      "title": "Sociological manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "16-sociological-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#16-sociological-manipulation"
+    },
+    {
+      "title": "Sociology of artificial intelligence",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "sociology-of-artificial-intelligence",
+      "legacyHref": "sociology-of-artificial-intelligence.html#sociology-of-artificial-intelligence"
+    },
+    {
+      "title": "Sponsored recommendations",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "1-corporate-influence-over-ai-recommendations",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#1-corporate-influence-over-ai-recommendations"
+    },
+    {
+      "title": "Surveillance capitalism",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "6-political-economy-of-artificial-intelligence",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#6-political-economy-of-artificial-intelligence"
+    },
+    {
+      "title": "Synthetic attachment",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "synthetic-attachment",
+      "legacyHref": "sociology-of-artificial-intelligence.html#synthetic-attachment"
+    },
+    {
+      "title": "Synthetic consensus",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "synthetic-consensus",
+      "legacyHref": "sociology-of-artificial-intelligence.html#synthetic-consensus"
+    },
+    {
+      "title": "Synthetic evidence",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "18-epistemic-gatekeeping-and-perceived-reality",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#18-epistemic-gatekeeping-and-perceived-reality"
+    },
+    {
+      "title": "Systemic fragility",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "systemic-fragility",
+      "legacyHref": "sociology-of-artificial-intelligence.html#systemic-fragility"
+    },
+    {
+      "title": "Technological determinism",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "technological-determinism",
+      "legacyHref": "sociology-of-artificial-intelligence.html#technological-determinism"
+    },
+    {
+      "title": "Technological lock-in",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "technological-lock-in",
+      "legacyHref": "sociology-of-artificial-intelligence.html#technological-lock-in"
+    },
+    {
+      "title": "Technological sovereignty",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "technological-sovereignty",
+      "legacyHref": "sociology-of-artificial-intelligence.html#technological-sovereignty"
+    },
+    {
+      "title": "Technological unemployment",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "technological-unemployment",
+      "legacyHref": "sociology-of-artificial-intelligence.html#technological-unemployment"
+    },
+    {
+      "title": "The digital paradox",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "11-the-digital-paradox",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#11-the-digital-paradox"
+    },
+    {
+      "title": "Traditional media versus conversational AI",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "10-traditional-media-versus-conversational-ai",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#10-traditional-media-versus-conversational-ai"
+    },
+    {
+      "title": "Traditional versus digital manipulation",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "anchor": "8-traditional-versus-digital-manipulation",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html#8-traditional-versus-digital-manipulation"
+    },
+    {
+      "title": "Trust economy",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "anchor": "7-commodification-of-trust-and-judgment",
+      "legacyHref": "ai-corporate-influence-and-political-power.html#7-commodification-of-trust-and-judgment"
+    },
+    {
+      "title": "Ulrich Beck",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "ulrich-beck",
+      "legacyHref": "sociology-of-artificial-intelligence.html#ulrich-beck"
+    },
+    {
+      "title": "Unintended consequences",
+      "file": "sociology-of-artificial-intelligence.md",
+      "anchor": "unintended-consequences",
+      "legacyHref": "sociology-of-artificial-intelligence.html#unintended-consequences"
+    }
+  ],
+  "documents": [
+    {
+      "title": "AI, Corporate Influence, and Political Power",
+      "file": "ai-corporate-influence-and-political-power.md",
+      "legacyHref": "ai-corporate-influence-and-political-power.html"
+    },
+    {
+      "title": "Collective Memory, Historical Truth, and Digital Gaslighting",
+      "file": "collective-memory-and-digital-gaslighting.md",
+      "legacyHref": "collective-memory-and-digital-gaslighting.html"
+    },
+    {
+      "title": "Sociology of Artificial Intelligence: Research Agenda",
+      "file": "sociology-of-artificial-intelligence.md",
+      "legacyHref": "sociology-of-artificial-intelligence.html"
+    }
+  ]
+}
