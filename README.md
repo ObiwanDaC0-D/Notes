@@ -1,15 +1,12 @@
-# Notes — Version 2
+# Notes — Version 3
 
-Run from the repository root:
+Open or transfer index.html alone to a JavaScript-capable browser or local HTML viewer. No server or internet required for the library itself. iOS Files preview may not execute scripts or preserve favorites; test your viewer.
 
-```sh
-python -m http.server 8000
-```
-
-Open http://localhost:8000/ in your browser. No internet required. Direct file opening is not supported. Favorites are browser/origin-specific; Version 1 favorites migrate automatically only if accessible in the same origin.
+To regenerate after editing Markdown or index.json: run `python build.py` from the repository root. Python standard library only. Commit generated index.html with sources.
 
 ## Versions
-- Version 1: preserved on branch `version-1`; individual HTML and Markdown files.
-- Version 2: shared reader, JSON index, Markdown-only notes, existing views and favorites.
+- Version 1: individual HTML notes (branch version-1).
+- Version 2: shared HTTP reader (branch version-2).
+- Version 3: portable single HTML library (main).
 
-See AGENTS.md for the editing workflow.
+Favorites remain browser-local; migration requires accessible storage. See AGENTS.md.
