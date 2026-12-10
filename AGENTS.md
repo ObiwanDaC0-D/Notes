@@ -1,33 +1,20 @@
-# AGENTS.md — Notes Version 2
+# AGENTS.md — Notes Version 3 (portable)
 
-## Purpose
-A simple personal knowledge library. Read this file, index.json, and relevant Markdown before editing. Only user-approved requests to add or revise notes authorize repository changes.
+Read this file, index.json and relevant Markdown before editing. Only user-approved additions or revisions authorize writes. Keep the library simple.
 
 ## Architecture
-- index.html: alphabetical navigation, view toggle, favorites.
-- index.json: authoritative metadata, version: 2, subjects and documents arrays.
-- reader.html: shared Markdown renderer.
-- Root-level topic-slug.md: authoritative note content; no per-topic HTML.
-- AGENTS.md: workflow; README.md: launch instructions and version history.
-- version-1 branch: preserved previous architecture.
-
-Keep root-level Markdown filenames lowercase and hyphen-separated. Each index entry has title, file, and (for subjects) anchor; migrated entries also have legacyHref, which must be preserved. Document entries omit anchor. The reader URL is reader.html?file=topic-slug.md#heading-id. Heading IDs use lowercase ASCII, remove punctuation except hyphens, replace each space with a hyphen. Preserve existing headings/IDs and avoid duplicates. Use Markdown headings, paragraphs, ordered/unordered lists, simple links, bold, italic and inline code; the lightweight renderer is not a full CommonMark implementation. Extend and test it if richer formatting is explicitly needed. Cross-note links use relative .md filenames and optional anchors.
+Markdown notes are authoritative; index.json holds version 3, subjects and documents arrays. Each entry has title, file and (subjects only) anchor; preserve legacyHref when present. template.html is the shared interface and renderer. build.py embeds metadata and all Markdown into index.html, the generated portable library. Never manually edit generated index.html alone. No server, network, external dependencies or per-topic HTML needed. Versions 1 and 2 are preserved on version-1 and version-2 branches.
 
 ## Workflow
-1. Inspect current files and decide whether to extend a related note or create a new one.
-2. Write coherent Markdown with title, internal contents links, sections, related links, evidence limits and caveats. Distinguish research questions from established findings; never invent citations.
-3. Update index.json: add one document entry per note and useful subject entries pointing to actual headings. Avoid duplicate entries. Sort alphabetically; UI also sorts dynamically and hides empty letter categories.
-4. Preserve unrelated entries and existing titles/file/anchor/legacyHref values so favorites survive. Do not edit index.html for routine content additions.
-5. Validate JSON, all changed paths and anchors, duplicate IDs and entries, internal links and JS syntax if changed. Browser-test view toggle, favorites, filtering, persistence, rendering and direct anchors when available. Report unperformed tests.
-6. Commit with current SHAs, creating notes before metadata. Report actual counts, links, decisions and blockers.
+1. Decide whether to extend an existing note or create a distinct Markdown document. Use lowercase hyphenated root filenames, headings, paragraphs, lists, simple links, bold, italic and inline code. The renderer is not full CommonMark. Preserve evidence caveats and never invent citations.
+2. Update index.json with one document entry and useful subject entries. Avoid duplicates; preserve existing titles, paths and anchors. Heading IDs: lowercase ASCII, remove punctuation except hyphens, replace each space with a hyphen. Cross-note links use relative Markdown filenames and optional anchors.
+3. Run python build.py from repository root, or reproduce its embedding exactly if only connector access is available. Commit regenerated index.html with source changes. Validate paths, anchors, duplicates, JavaScript syntax, and absence of external fetches. Test offline opening, view toggles, favorite persistence, links and phone behavior when possible; report tests not performed.
+4. Report changes, counts, commits and blockers. Use current SHAs and preserve unrelated material.
 
 ## Interface contract
-Maintain subject/document views, only populated letters, ☆ for unselected and literal * for favorites, Favorites only filter, and browser-local storage keys notes-index-view and notes-favorites. Favorite keys are section ID + "|" + reader href + "|" + title. Preserve legacyHref migration for Version 1. Storage is origin-specific: file:// favorites may not transfer to localhost; do not promise cross-origin or cross-device synchronization. Never commit personal favorites.
+Subjects and Document titles views, populated letters only, ☆ unselected and * selected, Favorites only filter. Keep notes-index-view and notes-favorites localStorage keys. Preserve Version 2 favorite identifiers (section ID + | + reader.html?file=encoded filename plus optional #anchor + | + title) even though navigation now uses #note=filename&section=anchor. Keep Version 1 legacyHref migration. Storage may be unavailable in local file viewers; never promise cross-origin or cross-device persistence. Do not commit personal favorites.
 
-## Running
-Serve the repository over HTTP, e.g. python -m http.server 8000 from the repository root, then open http://localhost:8000/. No internet connection is needed for local serving. Direct file:// opening is not supported because fetch may be blocked. Keep private notes private; do not enable public hosting without permission.
-
-## Simplicity
-Plain HTML/CSS/JS, no external dependencies, build system, database, or accounts. Do not redesign for routine additions. Ask only when necessary.
+## Usage
+Open generated index.html in a JavaScript-capable browser or local HTML viewer. iOS Files preview may disable scripts or storage; actual iPhone testing is required. No public hosting without permission.
 
 Typical prompt: Read AGENTS.md in my Notes repository and add this discussion to the index.
